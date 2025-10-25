@@ -1,0 +1,52 @@
+/* Navbar.css */
+.navbar {
+    background-color: #ffffff;
+    padding: 1rem 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  .navbar__logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ff7f50; /* Accent color */
+    width: 10rem;
+    height: 8rem;
+  }
+  .navbar__logo_desc {
+    font-size: smaller;
+    color: darkslateblue;
+  }
+  .navbar__menu {
+    display: flex;
+    gap: 2rem;
+  }
+  
+  .navbar__link {
+    font-size: 1rem;
+    color: #333;
+    font-weight: 500;
+    text-transform: uppercase;
+  }
+  
+  .navbar__link:hover {
+    color: #ff7f50; /* Accent color */
+  }
+  
+  .navbar__button {
+    background-color: #ff7f50;
+    color: #fff;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 25px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .navbar__button:hover {
+    background-color: #ff5e3a;
+  }
+  

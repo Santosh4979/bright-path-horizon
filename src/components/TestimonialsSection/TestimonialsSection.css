@@ -1,0 +1,31 @@
+/* TestimonialsSection.css */
+.testimonials {
+    padding: 4rem 2rem;
+    background-color: #ffffff;
+    text-align: center;
+  }
+  
+  .testimonial-item {
+    margin-bottom: 2rem;
+  }
+  
+  .testimonial-item h3 {
+    font-size: 1.4rem;
+    color: #2b2b2b;
+    font-weight: 600;
+  }
+  
+  .testimonial-item p {
+    font-size: 1rem;
+    color: #666;
+    margin: 1rem 0;
+  }
+  
+  .testimonial-item img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+  }
+  

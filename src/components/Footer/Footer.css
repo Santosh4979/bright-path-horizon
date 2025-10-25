@@ -1,0 +1,29 @@
+.footer {
+    background-color: #f8f9fa;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .footer__socials {
+    margin-bottom: 15px;
+  }
+  
+  .footer__socials__link {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #007bff;
+  }
+  
+  .footer__text {
+    font-size: 14px;
+  }
+  
+  .footer__text a {
+    text-decoration: none;
+    color: #007bff;
+  }
+  
+  .footer__text a:hover {
+    text-decoration: underline;
+  }
+  

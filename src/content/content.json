@@ -1,0 +1,147 @@
+{
+  "footer": {
+    "copyright": "© 2025 Bright Path Horizon. All rights reserved.",
+    "socialLinks": [
+      {
+        "platform": "Facebook",
+        "url": "https://facebook.com",
+        "icon": "📘"
+      },
+      {
+        "platform": "Twitter",
+        "url": "https://twitter.com",
+        "icon": "🐦"
+      },
+      {
+        "platform": "Instagram",
+        "url": "https://instagram.com",
+        "icon": "📸"
+      }
+    ],
+    "contactInfo": {
+      "email": "contact@brightpathhorizon.com",
+      "phone": "+1-800-555-1234"
+    }
+  },
+  "about": {
+    "title": "About Bright Path Horizon",
+    "description": "At Bright Path Horizon, we are dedicated to empowering individuals with personalized coaching and mentorship. Our mission is to help you achieve your dreams by providing guidance, support, and the tools you need to succeed in your personal and professional life.",
+    "image": "https://via.placeholder.com/600x400",
+    "features": [
+      "Personalized coaching plans",
+      "Expert mentors with years of experience",
+      "A supportive community to help you grow"
+    ]
+  },
+  "contact": {
+    "title": "Contact Us",
+    "formFields": [
+      { "label": "Name", "type": "text", "name": "name", "required": true },
+      { "label": "Email", "type": "email", "name": "email", "required": true },
+      {
+        "label": "Message",
+        "type": "textarea",
+        "name": "message",
+        "required": true
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "testimonials": [
+      {
+        "name": "John Doe",
+        "text": "Bright Path Horizon has completely transformed my life. The support and resources provided are unparalleled!",
+        "role": "Software Engineer"
+      },
+      {
+        "name": "Jane Smith",
+        "text": "Thanks to their coaching, I’ve achieved my dream job. The team is amazing and truly cares about your growth.",
+        "role": "Marketing Manager"
+      },
+      {
+        "name": "Michael Lee",
+        "text": "The experience has been exceptional. Highly recommend Bright Path Horizon for anyone looking to level up.",
+        "role": "Entrepreneur"
+      }
+    ]
+  },
+  "services": {
+    "title": "Our Services",
+    "description": "Explore our wide range of services designed to help you achieve your goals.",
+    "servicesList": [
+      {
+        "title": "Career Coaching",
+        "description": "Personalized career coaching to help you land your dream job.",
+        "icon": "🎯"
+      },
+      {
+        "title": "Skill Development",
+        "description": "Learn and develop in-demand skills to stay ahead in your field.",
+        "icon": "📚"
+      },
+      {
+        "title": "Leadership Training",
+        "description": "Build strong leadership qualities to excel in your career.",
+        "icon": "🌟"
+      }
+    ]
+  },
+  "hero": {
+    "title": "Welcome to Bright Path Horizon",
+    "subtitle": "Empowering you to achieve your dreams through personalized coaching and guidance.",
+    "ctaText": "Get Started",
+    "ctaLink": "/contact",
+    "backgroundImage": "https://via.placeholder.com/1200x600"
+  },
+
+  "aboutPage": {
+    "title": "Who We Are",
+    "description": "Bright Path Horizon is your trusted partner in achieving personal and professional growth. We are passionate about transforming lives through tailored coaching, mentorship, and a supportive community. Our approach is rooted in understanding your unique aspirations and helping you turn them into reality.",
+    "mission": "Our mission is to empower individuals to reach their full potential by providing expert guidance and resources that foster growth and success.",
+    "vision": "To create a world where everyone has access to the support and tools they need to achieve their dreams.",
+    "image": "https://via.placeholder.com/800x400",
+    "values": [
+      "Empathy and understanding",
+      "Commitment to excellence",
+      "Fostering a growth mindset"
+    ]
+  },
+  "servicesPage": [
+    {
+      "title": "Life Coaching",
+      "description": "Personalized coaching sessions to help you achieve your goals."
+    },
+    {
+      "title": "Career Guidance",
+      "description": "Expert advice to guide you through your professional journey."
+    },
+    {
+      "title": "Mindset Transformation",
+      "description": "Transform your mindset for personal growth and success."
+    }
+  ],
+  "contactPage": {
+    "title": "Get in Touch",
+    "form": {
+      "name": "Your Name",
+      "email": "Your Email",
+      "message": "Your Message",
+      "submitText": "Submit"
+    }
+  },
+  "heroSection": {
+    "title": "Empowering Your Future",
+    "description": "Transforming lives with personalized coaching and guidance.",
+    "buttonText": "Get Started"
+  },
+  "navbar": {
+    "logo": "public/Brightpaths.png",
+    "links": [
+      { "label": "Home", "href": "#" },
+      { "label": "About", "href": "#about" },
+      { "label": "Services", "href": "#services" },
+      { "label": "Contact", "href": "#contact" }
+    ]
+  }
+}
